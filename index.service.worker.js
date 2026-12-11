@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796970557|3603967';
+const CACHE_VERSION = '1797001131|8254693';
 /** @type {string} */
 const CACHE_PREFIX = 'Miles's Adventur-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
